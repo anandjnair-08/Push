@@ -1,0 +1,7 @@
+name: Push
+description: ""
+ports: []
+bricks:
+- arduino:video_object_detection:
+    model: ei-model-1189066-2
+icon: 😀
